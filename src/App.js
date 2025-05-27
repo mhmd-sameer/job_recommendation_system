@@ -38,7 +38,7 @@
                 data.append(key, formData[key]);
             }
 
-            fetch('http://127.0.0.1:5000/predict', {
+            fetch('https://job-recommendation-system-fnph.onrender.com/predict', {
                 method: 'POST',
                 body: data,
                 headers: {
@@ -228,7 +228,7 @@
                             <option value="9">Cloud computing</option>
                         </select><br /><br />
 
-                        <button type="submit">Predict</button>
+                        <button type="submit" onClick={handleSubmit}>Predict</button>
                     </form>
                     <div className="result">
                         <h2>Prediction:</h2>
