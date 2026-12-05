@@ -7,5 +7,13 @@ jobs:
     steps:
       - name: Get Code
         uses: actions/checkout@v4
+      - name: set up node
+        uses: actions/setup-node@v4
+        with:
+          ndoe-version: 22
+      - name: install dependencies
+        run: npm ci
+      - name: Build node project
+        run: npm run build
       - name: dummy message
         run: echo "successfully executed"
